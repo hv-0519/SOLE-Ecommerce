@@ -1,0 +1,57 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials*.json
+*.secret*
+
+# AI tooling / MCP configuration (may contain API keys)
+.claude/
+.mcp.json
+mcp.json
+.cursor/
+.21st/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Test artefacts
+playwright-report/
+test-results/
+coverage/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

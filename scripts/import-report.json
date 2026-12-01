@@ -1,0 +1,712 @@
+{
+  "source": "D:\\Shoes",
+  "imported": [
+    {
+      "id": "sole-014",
+      "file": "Shoes Imgs\\IMG-20261201-WA0014.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-015",
+      "file": "Shoes Imgs\\IMG-20261201-WA0015.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-016",
+      "file": "Shoes Imgs\\IMG-20261201-WA0016.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-017",
+      "file": "Shoes Imgs\\IMG-20261201-WA0017.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-018",
+      "file": "Shoes Imgs\\IMG-20261201-WA0018.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-019",
+      "file": "Shoes Imgs\\IMG-20261201-WA0019.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-020",
+      "file": "Shoes Imgs\\IMG-20261201-WA0020.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-021",
+      "file": "Shoes Imgs\\IMG-20261201-WA0021.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-022",
+      "file": "Shoes Imgs\\IMG-20261201-WA0022.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-023",
+      "file": "Shoes Imgs\\IMG-20261201-WA0023.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-024",
+      "file": "Shoes Imgs\\IMG-20261201-WA0024.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-025",
+      "file": "Shoes Imgs\\IMG-20261201-WA0025.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-026",
+      "file": "Shoes Imgs\\IMG-20261201-WA0026.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-027",
+      "file": "Shoes Imgs\\IMG-20261201-WA0027.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-028",
+      "file": "Shoes Imgs\\IMG-20261201-WA0028.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-029",
+      "file": "Shoes Imgs\\IMG-20261201-WA0029.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-030",
+      "file": "Shoes Imgs\\IMG-20261201-WA0030.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-031",
+      "file": "Shoes Imgs\\IMG-20261201-WA0031.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-032",
+      "file": "Shoes Imgs\\IMG-20261201-WA0032.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-033",
+      "file": "Shoes Imgs\\IMG-20261201-WA0033.jpg",
+      "badgeRemoved": "cropped",
+      "width": 1400,
+      "height": 931
+    },
+    {
+      "id": "sole-034",
+      "file": "Shoes Imgs\\IMG-20261201-WA0034.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-035",
+      "file": "Shoes Imgs\\IMG-20261201-WA0035.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-036",
+      "file": "Shoes Imgs\\IMG-20261201-WA0036.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-037",
+      "file": "Shoes Imgs\\IMG-20261201-WA0037.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-038",
+      "file": "Shoes Imgs\\IMG-20261201-WA0038.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-039",
+      "file": "Shoes Imgs\\IMG-20261201-WA0039.jpg",
+      "badgeRemoved": "cropped",
+      "width": 1400,
+      "height": 942
+    },
+    {
+      "id": "sole-040",
+      "file": "Shoes Imgs\\IMG-20261201-WA0040.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-041",
+      "file": "Shoes Imgs\\IMG-20261201-WA0041.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-042",
+      "file": "Shoes Imgs\\IMG-20261201-WA0042.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-043",
+      "file": "Shoes Imgs\\IMG-20261201-WA0043.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-044",
+      "file": "Shoes Imgs\\IMG-20261201-WA0044.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-045",
+      "file": "Shoes Imgs\\IMG-20261201-WA0045.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-046",
+      "file": "Shoes Imgs\\IMG-20261201-WA0046.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-047",
+      "file": "Shoes Imgs\\IMG-20261201-WA0047.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-048",
+      "file": "Shoes Imgs\\IMG-20261201-WA0048.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-049",
+      "file": "Shoes Imgs\\IMG-20261201-WA0049.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-050",
+      "file": "Shoes Imgs\\IMG-20261201-WA0050.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-051",
+      "file": "Shoes Imgs\\IMG-20261201-WA0051.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-052",
+      "file": "Shoes Imgs\\IMG-20261201-WA0052.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-053",
+      "file": "Shoes Imgs\\IMG-20261201-WA0053.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-054",
+      "file": "Shoes Imgs\\IMG-20261201-WA0054.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-055",
+      "file": "Shoes Imgs\\IMG-20261201-WA0055.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-056",
+      "file": "Shoes Imgs\\IMG-20261201-WA0056.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-057",
+      "file": "Shoes Imgs\\IMG-20261201-WA0057.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-058",
+      "file": "Shoes Imgs\\IMG-20261201-WA0058.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-059",
+      "file": "Shoes Imgs\\IMG-20261201-WA0059.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-060",
+      "file": "Shoes Imgs\\IMG-20261201-WA0060.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-061",
+      "file": "Shoes Imgs\\IMG-20261201-WA0061.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-062",
+      "file": "Shoes Imgs\\IMG-20261201-WA0062.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-063",
+      "file": "Shoes Imgs\\IMG-20261201-WA0063.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-064",
+      "file": "Shoes Imgs\\IMG-20261201-WA0064.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-065",
+      "file": "Shoes Imgs\\IMG-20261201-WA0065.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-066",
+      "file": "Shoes Imgs\\IMG-20261201-WA0066.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-067",
+      "file": "Shoes Imgs\\IMG-20261201-WA0067.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-068",
+      "file": "Shoes Imgs\\IMG-20261201-WA0068.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-069",
+      "file": "Shoes Imgs\\IMG-20261201-WA0069.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-070",
+      "file": "Shoes Imgs\\IMG-20261201-WA0070.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-071",
+      "file": "Shoes Imgs\\IMG-20261201-WA0071.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-072",
+      "file": "Shoes Imgs\\IMG-20261201-WA0072.jpg",
+      "badgeRemoved": "cropped",
+      "width": 1400,
+      "height": 868
+    },
+    {
+      "id": "sole-073",
+      "file": "Shoes Imgs\\IMG-20261201-WA0073.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-074",
+      "file": "Shoes Imgs\\IMG-20261201-WA0074.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-075",
+      "file": "Shoes Imgs\\IMG-20261201-WA0075.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-076",
+      "file": "Shoes Imgs\\IMG-20261201-WA0076.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-077",
+      "file": "Shoes Imgs\\IMG-20261201-WA0077.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-078",
+      "file": "Shoes Imgs\\IMG-20261201-WA0078.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-079",
+      "file": "Shoes Imgs\\IMG-20261201-WA0079.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-080",
+      "file": "Shoes Imgs\\IMG-20261201-WA0080.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-081",
+      "file": "Shoes Imgs\\IMG-20261201-WA0081.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-082",
+      "file": "Shoes Imgs\\IMG-20261201-WA0082.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-083",
+      "file": "Shoes Imgs\\IMG-20261201-WA0083.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-084",
+      "file": "Shoes Imgs\\IMG-20261201-WA0084.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-085",
+      "file": "Shoes Imgs\\IMG-20261201-WA0085.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-086",
+      "file": "Shoes Imgs\\IMG-20261201-WA0086.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-087",
+      "file": "Shoes Imgs\\IMG-20261201-WA0087.jpg",
+      "badgeRemoved": "cropped",
+      "width": 1400,
+      "height": 868
+    },
+    {
+      "id": "sole-088",
+      "file": "Shoes Imgs\\IMG-20261201-WA0088.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-089",
+      "file": "Shoes Imgs\\IMG-20261201-WA0089.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-090",
+      "file": "Shoes Imgs\\IMG-20261201-WA0090.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-091",
+      "file": "Shoes Imgs\\IMG-20261201-WA0091.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-092",
+      "file": "Shoes Imgs\\IMG-20261201-WA0092.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-093",
+      "file": "Shoes Imgs\\IMG-20261201-WA0093.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-094",
+      "file": "Shoes Imgs\\IMG-20261201-WA0094.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-095",
+      "file": "Shoes Imgs\\IMG-20261201-WA0095.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-096",
+      "file": "Shoes Imgs\\IMG-20261201-WA0096.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-097",
+      "file": "Shoes Imgs\\IMG-20261201-WA0097.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-098",
+      "file": "Shoes Imgs\\IMG-20261201-WA0098.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-099",
+      "file": "Shoes Imgs\\IMG-20261201-WA0099.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-100",
+      "file": "Shoes Imgs\\IMG-20261201-WA0100.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-101",
+      "file": "Shoes Imgs\\IMG-20261201-WA0101.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-102",
+      "file": "Shoes Imgs\\IMG-20261201-WA0102.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-103",
+      "file": "Shoes Imgs\\IMG-20261201-WA0103.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-104",
+      "file": "Shoes Imgs\\IMG-20261201-WA0104.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-105",
+      "file": "Shoes Imgs\\IMG-20261201-WA0105.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-106",
+      "file": "Shoes Imgs\\IMG-20261201-WA0106.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-107",
+      "file": "Shoes Imgs\\IMG-20261201-WA0107.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "id": "sole-108",
+      "file": "Shoes Imgs\\IMG-20261201-WA0108.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1059
+    },
+    {
+      "id": "sole-109",
+      "file": "Shoes Imgs\\IMG-20261201-WA0109.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1048
+    },
+    {
+      "id": "sole-110",
+      "file": "Shoes Imgs\\IMG-20261201-WA0110.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1069
+    },
+    {
+      "id": "sole-111",
+      "file": "Shoes Imgs\\IMG-20261201-WA0111.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1059
+    },
+    {
+      "id": "sole-112",
+      "file": "Shoes Imgs\\IMG-20261201-WA0112.jpg",
+      "badgeRemoved": "patched",
+      "width": 1400,
+      "height": 1068
+    }
+  ],
+  "skipped": [
+    {
+      "file": "MENS SPORTS SHOES PPT 23.11.26-IMAGE&PRICE-updated.pdf",
+      "reason": "not an image (.pdf)"
+    },
+    {
+      "file": "RNT SCHOOL,CASUAL,BELLY,EVA SANDAL.pdf",
+      "reason": "not an image (.pdf)"
+    },
+    {
+      "file": "Shoes Imgs\\IMG-20261201-WA0013.jpg",
+      "reason": "brand/logo artwork, not a product photo"
+    }
+  ]
+}
