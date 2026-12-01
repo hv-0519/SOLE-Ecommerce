@@ -39,7 +39,7 @@ onBeforeUnmount(() => window.removeEventListener('resize', update))
     </div>
     <ul
       ref="track"
-      class="no-scrollbar -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 pb-2 sm:-mx-8 sm:scroll-px-8 sm:px-8 lg:-mx-12 lg:scroll-px-12 lg:gap-6 lg:px-12"
+      class="no-scrollbar bleed-x flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 lg:gap-6"
       :aria-label="label"
       @scroll.passive="update"
     >

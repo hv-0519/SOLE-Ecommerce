@@ -62,3 +62,29 @@ All 21st components are React/shadcn. None were installed or copied: each was **
 | `src/components/home/HeroEditorial.vue` | Editorial Hero **19075** / Editorial Collage Hero **19074** (description only) | Tagline + oversized headline + CTAs beside an overlapping image collage | Fluid type, real product photos, price chip on the hero image |
 
 Not used: `get_inspiration`, themes and templates. No 21st packages or `npx shadcn add` installs were made, so there is no React in the project.
+
+---
+
+## 3. Revision 2: IBM Plex Sans, dark mode, responsive audit
+
+### UI/UX Pro Max
+Queries and decisions are logged in [`design-system.md` §1.1](./design-system.md). In short:
+- **Typography:** IBM Plex Sans (*Financial Trust* pairing).
+- **Dark palette:** derived from the skill's `color-dark-mode`, `dark-mode-pairing` and `color-accessible-pairs` rules. The skill's generated dark tokens were reviewed and **not** copied: slate surfaces would shift the brand, and their `primary` was unreadable on dark.
+- **Responsive audit:** driven by the *Horizontal Scroll* rule.
+- **No database match** for theme toggling, flash prevention or scrollbar styling (5 queries, including retries). Those parts follow general best practice and are labelled that way.
+
+### 21st.dev MCP
+
+| Call | Result |
+|---|---|
+| `search` "theme toggle sun moon dark mode switch" | Sun Moon Dark Mode Theme Toggle – dhxwhy (36079), Theme Toggle – serayudigital (43774), Theme Toggle – luv-jeri (37503), **Sliding Icon Theme Switch – bundui (25201)**, **Animated Theme Toggle – johuniq (10448)**, Theme Toggle – campsite (554) |
+| `search` "thin custom scrollbar minimal" | Tile Scrollbar (27042), Scroll Area – shadcn (803), Scroll Area (4423) |
+| `get_component` 10448 (Animated Theme Toggle) | ❌ **Failed twice: `ECONNRESET`** (the 21st.dev server closed the connection). Not retried further. |
+
+How the results were used:
+
+| SOLE file | 21st pattern | Adapted | Not taken |
+|---|---|---|---|
+| `src/components/layout/ThemeToggle.vue` | Animated Theme Toggle **10448** + Sliding Icon Theme Switch **25201** (descriptions only; no code was retrieved) | One icon showing the current mode; it rotates and scales out while the other rotates in. Persistence and reduced-motion handling as described for 36079. | framer-motion, next-themes, the animated "sky" scene, the light/dark/system 3-way cycle |
+| Scrollbars (`src/style.css`) | Scroll Area 803 / 4423 | — | **Rejected.** They replace native scrolling with a JavaScript scroll container. SOLE keeps native scrolling and styles it with CSS, which is better for performance, accessibility and keyboard/touch behaviour. |

@@ -27,7 +27,7 @@ function remove(p) {
 
 <template>
   <div class="container-x pt-10 lg:pt-14">
-    <h1 class="border-b border-line pb-8 text-4xl font-extrabold sm:text-5xl lg:text-6xl">
+    <h1 class="border-b border-line pb-8 text-4xl font-bold sm:text-5xl lg:text-6xl">
       Wishlist <span class="font-sans text-2xl font-medium text-muted-ink">({{ wishlist.count }})</span>
     </h1>
 

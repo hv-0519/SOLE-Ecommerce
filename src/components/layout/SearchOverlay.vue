@@ -40,7 +40,7 @@ function go(p) {
 <template>
   <Teleport to="body">
     <Transition name="scrim">
-      <div v-if="open" class="fixed inset-0 z-[60] bg-primary/50" aria-hidden="true" @click="close" />
+      <div v-if="open" class="fixed inset-0 z-[60] bg-black/55" aria-hidden="true" @click="close" />
     </Transition>
     <Transition name="drop">
       <div v-if="open" ref="panel" role="dialog" aria-modal="true" aria-label="Search" class="fixed inset-x-0 top-0 z-[70] bg-bg">
@@ -55,7 +55,7 @@ function go(p) {
               type="search"
               autocomplete="off"
               placeholder="Search runners, court, boots…"
-              class="min-w-0 flex-1 bg-transparent font-display text-2xl font-semibold outline-none placeholder:text-line-strong sm:text-4xl"
+              class="min-w-0 flex-1 bg-transparent text-2xl font-semibold outline-none placeholder:text-line-strong sm:text-4xl"
             />
             <button type="button" class="icon-btn" aria-label="Close search" @click="close">
               <X class="size-6" aria-hidden="true" />
@@ -87,7 +87,7 @@ function go(p) {
                   v-for="c in CATEGORIES"
                   :key="c.slug"
                   :to="{ name: 'shop', query: { cat: c.slug } }"
-                  class="inline-flex min-h-11 items-center rounded-full border border-line px-5 text-sm font-semibold transition-colors hover:border-primary hover:bg-primary hover:text-white"
+                  class="inline-flex min-h-11 items-center rounded-full border border-line px-5 text-sm font-semibold transition-colors hover:border-primary hover:bg-primary hover:text-on-primary"
                   @click="close"
                 >{{ c.label }}</RouterLink>
               </div>

@@ -71,10 +71,10 @@ function pickSize(v) {
         </div>
 
         <div class="min-w-0 lg:col-span-5 xl:col-span-4">
-          <div class="lg:sticky lg:top-[132px]">
+          <div class="lg:sticky lg:top-[calc(var(--header-h)+1.5rem)]">
             <p class="eyebrow">{{ product.categoryLabel }} · {{ product.colorways }} colourways</p>
-            <h1 class="mt-3 text-4xl font-extrabold sm:text-5xl">{{ product.name }}</h1>
-            <p class="mt-4 font-display text-3xl font-bold tabular-nums">{{ formatINR(product.price) }}</p>
+            <h1 class="mt-3 text-[clamp(2rem,9vw,3rem)] font-bold">{{ product.name }}</h1>
+            <p class="mt-4 text-3xl font-bold tabular-nums">{{ formatINR(product.price) }}</p>
             <p class="mt-1 text-xs text-muted-ink">Price as marked on the source catalog photo · incl. of all taxes (demo)</p>
 
             <p class="mt-6 leading-relaxed text-secondary">{{ product.description }}</p>
@@ -97,8 +97,8 @@ function pickSize(v) {
             <div class="mt-6 grid grid-cols-[1fr_auto] gap-3">
               <button
                 type="button"
-                class="btn min-h-14 text-base text-white transition-colors"
-                :class="added ? 'bg-success' : 'bg-primary hover:bg-accent'"
+                class="btn min-h-14 text-base transition-colors"
+                :class="added ? 'bg-success text-on-success' : 'bg-primary text-on-primary hover:bg-accent hover:text-on-accent'"
                 @click="addToBag"
               >
                 <template v-if="added"><Check class="size-5" aria-hidden="true" /> Added to bag</template>

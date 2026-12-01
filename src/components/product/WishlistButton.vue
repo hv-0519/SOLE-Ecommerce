@@ -31,7 +31,7 @@ function toggle(e) {
     :aria-label="wishlist.has(product.id) ? `Remove ${product.name} from wishlist` : `Save ${product.name} to wishlist`"
     :class="
       variant === 'overlay'
-        ? 'grid size-11 place-items-center rounded-full bg-white/95 text-primary transition-colors duration-200 hover:bg-white hover:text-accent'
+        ? 'grid size-11 place-items-center rounded-full bg-surface/95 text-primary transition-colors duration-200 hover:bg-surface hover:text-accent'
         : 'inline-flex min-h-12 items-center justify-center gap-2 border border-line px-5 text-sm font-semibold transition-colors duration-200 hover:border-primary'
     "
     @click="toggle"

@@ -32,7 +32,7 @@ const cart = useCartStore()
       </div>
       <div class="flex justify-between border-t border-line pt-3 text-base">
         <dt class="font-semibold">Total</dt>
-        <dd class="font-display text-xl font-bold tabular-nums">{{ formatINR(cart.total) }}</dd>
+        <dd class="text-xl font-bold tabular-nums">{{ formatINR(cart.total) }}</dd>
       </div>
     </dl>
   </div>

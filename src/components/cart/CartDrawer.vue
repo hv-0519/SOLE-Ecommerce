@@ -20,7 +20,7 @@ watch(() => route.fullPath, () => (cart.drawerOpen = false))
       <div class="mb-5 grid size-16 place-items-center rounded-full bg-muted">
         <ShoppingBag class="size-7 text-secondary" aria-hidden="true" />
       </div>
-      <p class="font-display text-2xl font-bold">Your bag is empty</p>
+      <p class="text-2xl font-bold">Your bag is empty</p>
       <p class="mt-2 text-muted-ink">Find something you love. 99 styles are waiting.</p>
       <RouterLink to="/shop" class="btn-primary mt-8" data-autofocus>Start shopping</RouterLink>
     </div>

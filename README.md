@@ -31,16 +31,18 @@ Requirements: Node.js 20.19+ (built with Node 24.11), npm.
 
 ## Stack
 
-Vue 3.5 (`<script setup>`) · Vite 8 · Tailwind CSS 4 · Vue Router 5 · Pinia 4 · Lucide icons. No other runtime dependencies. Animations use CSS and one IntersectionObserver directive.
+Vue 3.5 (`<script setup>`) · Vite 8 · Tailwind CSS 4 · Vue Router 5 · Pinia 4 · Lucide icons · IBM Plex Sans. No other runtime dependencies. Animations use CSS and one IntersectionObserver directive.
 
 ## Features
 
-- **Home:** announcement bar, sticky header with category nav and search overlay, editorial hero, featured collections, new arrivals, shop-by-category, full-width promo, best sellers, trending rail, brand story, newsletter (demo confirmation), footer.
+- **Home:** sticky header with category nav, search overlay and light/dark toggle, editorial hero, featured collections, new arrivals, shop-by-category, full-width promo, best sellers, trending rail, brand story, newsletter (demo confirmation), footer.
 - **Shop** (`/shop`): search, category, UK size and price-range filters, 6 sort orders, removable chips, reactive category counts, empty state, "load more", mobile filter sheet. All filter state is in the URL, so filtered views can be shared and back/forward works.
 - **Product** (`/product/:id`): gallery with keyboard thumbnails, hover zoom and lightbox; size and quantity selection with validation; add-to-bag feedback; wishlist; info accordion; demo delivery info; related products.
 - **Cart:** drawer and `/cart` page, size-specific lines, quantity +/−, remove, live subtotal, free-delivery progress, persisted in `localStorage`.
 - **Wishlist** (`/wishlist`): heart toggles everywhere, move-to-bag with size choice, persisted.
 - **Checkout** (`/checkout`): contact, Indian address (state list, PIN, mobile validation), delivery method, blur validation plus a focused error summary, simulated processing, confirmation page `/order/:id`. **No card or UPI details are collected.**
+- **Light / dark mode:** toggle in the header (sun/moon). It follows the system theme on a first visit, saves your choice in `localStorage` (`sole.theme`), applies the theme before first paint (no flash), and syncs across tabs. All colours are semantic tokens in `src/style.css`; product photos are never recoloured.
+- **Responsive:** mobile-first, audited at 320, 375, 390, 430, 768, 1024, 1440 and 1920px in both themes, with no horizontal overflow. Thin 6px theme-aware scrollbars.
 - Accessibility: skip link, visible focus rings, focus-trapped dialogs with Esc, ARIA labels on icon buttons, live regions for cart/toasts, 44px targets, `prefers-reduced-motion` support.
 
 ## Product data: what is real and what is demo

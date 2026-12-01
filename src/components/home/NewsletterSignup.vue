@@ -21,10 +21,10 @@ function submit() {
 
 <template>
   <section class="container-x py-16 lg:py-24" aria-labelledby="nl-title">
-    <div class="grid gap-10 bg-primary px-6 py-14 text-white sm:px-12 lg:grid-cols-2 lg:items-center lg:px-16 lg:py-20">
+    <div class="grid gap-10 bg-inverse px-6 py-14 text-white sm:px-12 lg:grid-cols-2 lg:items-center lg:px-16 lg:py-20">
       <div>
         <p class="text-xs font-semibold uppercase tracking-[0.24em] text-white/80">The SOLE letter</p>
-        <h2 id="nl-title" class="mt-4 text-4xl font-extrabold sm:text-5xl">First look at new drops.</h2>
+        <h2 id="nl-title" class="mt-4 text-4xl font-bold sm:text-5xl">First look at new drops.</h2>
         <p class="mt-4 max-w-md text-white/85">New styles, restocks and the occasional colourway story. One email a fortnight.</p>
       </div>
       <div aria-live="polite">

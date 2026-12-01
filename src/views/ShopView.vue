@@ -57,7 +57,7 @@ function onSearchInput() {
           <span aria-hidden="true" class="mx-2">/</span>
           <span aria-current="page">Shop</span>
         </nav>
-        <h1 class="text-4xl font-extrabold sm:text-5xl lg:text-6xl">{{ heading }}</h1>
+        <h1 class="text-4xl font-bold sm:text-5xl lg:text-6xl">{{ heading }}</h1>
         <p class="mt-3 max-w-xl text-muted-ink">{{ blurb }}</p>
       </div>
       <div class="w-full sm:w-80">
@@ -75,20 +75,21 @@ function onSearchInput() {
     </div>
 
     <!-- Toolbar -->
-    <div class="sticky top-[108px] z-30 -mx-5 flex items-center justify-between gap-4 border-b border-line bg-bg/95 px-5 py-3 backdrop-blur-sm sm:-mx-8 sm:px-8 lg:static lg:mx-0 lg:border-0 lg:bg-transparent lg:px-0 lg:py-5 lg:backdrop-blur-none">
-      <button type="button" class="btn-outline min-h-11 px-4 lg:hidden" @click="drawer = true">
+    <!-- Two equal halves on mobile so neither control can push past the edge -->
+    <div class="bleed-x sticky top-(--header-h) z-30 grid grid-cols-2 items-center gap-3 border-b border-line bg-bg/95 py-3 backdrop-blur-sm sm:flex sm:justify-between sm:gap-4 lg:static lg:mx-0 lg:border-0 lg:bg-transparent lg:px-0 lg:py-5 lg:backdrop-blur-none">
+      <button type="button" class="btn-outline min-h-11 px-3 sm:px-4 lg:hidden" @click="drawer = true">
         <SlidersHorizontal class="size-4" aria-hidden="true" /> Filters
-        <span v-if="activeChips.length" class="grid size-5 place-items-center rounded-full bg-accent text-[0.7rem] text-white">{{ activeChips.length }}</span>
+        <span v-if="activeChips.length" class="count-badge bg-accent text-on-accent">{{ activeChips.length }}</span>
       </button>
       <p class="hidden text-sm text-muted-ink lg:block" aria-live="polite">
         Showing <strong class="text-primary">{{ results.length }}</strong> of {{ products.length }} styles
       </p>
-      <div class="flex items-center gap-3">
-        <label for="sort" class="hidden text-sm text-muted-ink sm:block">Sort by</label>
+      <div class="flex min-w-0 items-center gap-3">
+        <label for="sort" class="hidden shrink-0 text-sm text-muted-ink sm:block">Sort by</label>
         <select
           id="sort"
           :value="state.sort"
-          class="field min-h-11 w-auto py-2 pr-9 text-sm font-semibold"
+          class="field min-h-11 py-2 pr-9 text-sm font-semibold sm:w-auto"
           @change="filters.setSort($event.target.value)"
         >
           <option v-for="s in SORTS" :key="s.value" :value="s.value">{{ s.label }}</option>
@@ -99,7 +100,7 @@ function onSearchInput() {
     <div class="grid gap-10 lg:grid-cols-[260px_1fr] xl:gap-14">
       <!-- Sidebar (desktop) -->
       <aside class="hidden lg:block" aria-label="Filters">
-        <div class="sticky top-[132px] max-h-[calc(100vh-150px)] overflow-y-auto pb-6 pr-2">
+        <div class="sticky top-[calc(var(--header-h)+1.5rem)] max-h-[calc(100dvh-var(--header-h)-3rem)] overflow-y-auto pb-6 pr-2">
           <FilterPanel :filters="filters" />
         </div>
       </aside>
@@ -111,7 +112,7 @@ function onSearchInput() {
             v-for="c in activeChips"
             :key="c.key"
             type="button"
-            class="inline-flex min-h-9 items-center gap-1.5 rounded-full bg-muted pl-3.5 pr-2.5 text-sm font-semibold transition-colors hover:bg-primary hover:text-white"
+            class="inline-flex min-h-9 items-center gap-1.5 rounded-full bg-muted pl-3.5 pr-2.5 text-sm font-semibold transition-colors hover:bg-primary hover:text-on-primary"
             :aria-label="`Remove filter ${c.label}`"
             @click="c.clear"
           >

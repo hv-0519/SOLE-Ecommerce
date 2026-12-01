@@ -21,7 +21,7 @@ function run(t) {
       <div
         v-for="t in ui.toasts"
         :key="t.id"
-        class="pointer-events-auto flex w-full max-w-md items-center gap-3 bg-primary py-3 pl-4 pr-2 text-sm text-white shadow-lg"
+        class="pointer-events-auto flex w-full max-w-md items-center gap-3 bg-inverse py-3 pl-4 pr-2 text-sm text-white shadow-lg"
       >
         <CheckCircle2 class="size-5 shrink-0 text-accent" aria-hidden="true" />
         <span class="flex-1">{{ t.message }}</span>

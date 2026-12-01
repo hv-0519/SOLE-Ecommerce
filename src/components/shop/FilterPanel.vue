@@ -23,7 +23,7 @@ defineProps({ filters: { type: Object, required: true } })
               class="grid size-5 place-items-center border border-line-strong transition-colors peer-checked:border-primary peer-checked:bg-primary peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent [&>svg]:opacity-0 peer-checked:[&>svg]:opacity-100"
               aria-hidden="true"
             >
-              <Check class="size-3.5 text-white" />
+              <Check class="size-3.5 text-on-primary" />
             </span>
             <span class="flex-1 font-medium group-hover:text-accent">{{ c.label }}</span>
             <span class="tabular-nums text-muted-ink">{{ filters.categoryCounts.value[c.slug] }}</span>
@@ -44,7 +44,7 @@ defineProps({ filters: { type: Object, required: true } })
             @change="filters.toggleSize(s)"
           />
           <span
-            class="grid min-h-11 place-items-center border border-line text-sm font-semibold transition-colors hover:border-primary peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent"
+            class="grid min-h-11 place-items-center border border-line text-sm font-semibold transition-colors hover:border-primary peer-checked:border-primary peer-checked:bg-primary peer-checked:text-on-primary peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent"
           >{{ s }}</span>
           <span class="sr-only">UK {{ s }}</span>
         </label>

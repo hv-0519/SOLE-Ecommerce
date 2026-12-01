@@ -1,5 +1,4 @@
 <script setup>
-import AnnouncementBar from './components/layout/AnnouncementBar.vue'
 import SiteHeader from './components/layout/SiteHeader.vue'
 import SiteFooter from './components/layout/SiteFooter.vue'
 import MobileMenu from './components/layout/MobileMenu.vue'
@@ -11,9 +10,8 @@ import ToastHost from './components/layout/ToastHost.vue'
 <template>
   <a
     href="#main"
-    class="sr-only z-[100] bg-primary px-4 py-3 font-semibold text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+    class="sr-only z-[100] bg-primary px-4 py-3 font-semibold text-on-primary focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
   >Skip to content</a>
-  <AnnouncementBar />
   <SiteHeader />
   <main id="main" tabindex="-1" class="min-h-[60vh] outline-none">
     <RouterView v-slot="{ Component, route }">

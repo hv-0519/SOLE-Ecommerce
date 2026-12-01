@@ -23,7 +23,7 @@ const cats = CATEGORIES.map((c) => ({ ...c, product: productById[EDITORIAL.categ
               />
             </div>
             <div class="mt-3 flex items-baseline justify-between gap-2">
-              <h3 class="font-display text-lg font-bold transition-colors group-hover:text-accent">{{ c.label }}</h3>
+              <h3 class="text-lg font-bold transition-colors group-hover:text-accent">{{ c.label }}</h3>
               <span class="text-sm text-muted-ink">{{ c.count }}</span>
             </div>
             <p class="text-sm text-muted-ink">{{ c.blurb }}</p>

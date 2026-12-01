@@ -86,7 +86,7 @@ onBeforeUnmount(() => clearTimeout(timer))
 
       <span
         v-if="badge"
-        class="pointer-events-none absolute left-3 top-3 bg-primary px-2.5 py-1 text-[0.68rem] font-bold uppercase tracking-[0.16em] text-white"
+        class="pointer-events-none absolute left-3 top-3 bg-primary px-2.5 py-1 text-xs font-bold uppercase tracking-[0.14em] text-on-primary"
       >{{ badge }}</span>
 
       <div class="absolute right-3 top-3">
@@ -99,7 +99,7 @@ onBeforeUnmount(() => clearTimeout(timer))
         <button
           v-if="!pickerOpen"
           type="button"
-          class="flex size-11 items-center justify-center gap-2 rounded-full bg-white/95 text-sm font-semibold text-primary transition-all duration-300 hover:bg-primary hover:text-white focus-visible:translate-y-0 focus-visible:opacity-100 md:h-auto md:min-h-11 md:w-full md:translate-y-2 md:rounded-none md:opacity-0 md:group-hover/well:translate-y-0 md:group-hover/well:opacity-100"
+          class="flex size-11 items-center justify-center gap-2 rounded-full bg-surface/95 text-sm font-semibold text-primary transition-all duration-300 hover:bg-primary hover:text-on-primary focus-visible:translate-y-0 focus-visible:opacity-100 md:h-auto md:min-h-11 md:w-full md:translate-y-2 md:rounded-none md:opacity-0 md:group-hover/well:translate-y-0 md:group-hover/well:opacity-100"
           :aria-label="`Quick add ${product.name}`"
           :aria-expanded="pickerOpen"
           :aria-controls="pickerId"
@@ -110,7 +110,7 @@ onBeforeUnmount(() => clearTimeout(timer))
         <div
           v-else
           :id="pickerId"
-          class="bg-white p-3 animate-fade"
+          class="bg-surface p-3 animate-fade"
           role="group"
           :aria-label="`Choose a size for ${product.name}`"
         >
@@ -130,9 +130,9 @@ onBeforeUnmount(() => clearTimeout(timer))
               class="relative grid min-h-10 place-items-center border text-sm font-semibold transition-colors duration-150"
               :class="
                 justAdded === s.size
-                  ? 'border-success bg-success text-white'
+                  ? 'border-success bg-success text-on-success'
                   : s.inStock
-                    ? 'border-line hover:border-primary hover:bg-primary hover:text-white'
+                    ? 'border-line hover:border-primary hover:bg-primary hover:text-on-primary'
                     : 'border-line text-line-strong line-through'
               "
               @click="quickAdd(s.size)"
@@ -145,14 +145,19 @@ onBeforeUnmount(() => clearTimeout(timer))
       </div>
     </div>
 
-    <div class="flex items-start justify-between gap-3 pt-4">
+    <!--
+      Narrow 2-up cards (< 640px): name, meta and price stack so the full name
+      shows (up to 2 lines) instead of truncating to a few characters.
+      From sm: classic name-left / price-right row.
+    -->
+    <div class="flex flex-col gap-0.5 pt-3 sm:flex-row sm:items-start sm:justify-between sm:gap-3 sm:pt-4">
       <div class="min-w-0">
-        <h3 class="truncate font-sans text-[0.95rem] font-semibold tracking-normal">
+        <h3 class="line-clamp-2 text-[0.95rem] font-semibold leading-snug tracking-normal sm:truncate">
           <RouterLink :to="to" class="link-underline">{{ product.name }}</RouterLink>
         </h3>
         <p class="mt-0.5 truncate text-sm text-muted-ink">{{ product.categoryLabel }}<span class="hidden sm:inline"> · {{ product.colorways }} colourways</span></p>
       </div>
-      <p class="shrink-0 font-semibold tabular-nums">{{ formatINR(product.price) }}</p>
+      <p class="mt-1 shrink-0 font-semibold tabular-nums sm:mt-0">{{ formatINR(product.price) }}</p>
     </div>
   </article>
 </template>

@@ -82,17 +82,17 @@ function lbKey(e) {
             />
           </Transition>
         </button>
-        <span class="pointer-events-none absolute left-4 top-4 bg-white/95 px-2.5 py-1 font-mono text-xs font-semibold tabular-nums">
+        <span class="pointer-events-none absolute left-4 top-4 bg-surface/95 px-2.5 py-1 font-mono text-xs font-semibold tabular-nums">
           {{ pad(active + 1) }} <span class="font-normal text-muted-ink">/ {{ pad(images.length) }}</span>
         </span>
-        <span class="pointer-events-none absolute right-4 top-4 hidden items-center gap-1.5 bg-white/95 px-2.5 py-1 text-xs font-semibold md:flex">
+        <span class="pointer-events-none absolute right-4 top-4 hidden items-center gap-1.5 bg-surface/95 px-2.5 py-1 text-xs font-semibold md:flex">
           <ZoomIn class="size-3.5" aria-hidden="true" /> Hover to zoom · click to enlarge
         </span>
         <div class="absolute bottom-4 right-4 flex gap-2">
-          <button type="button" class="grid size-11 place-items-center rounded-full bg-white/95 transition-colors hover:bg-primary hover:text-white" aria-label="Previous image" @click="choose(active - 1)">
+          <button type="button" class="grid size-11 place-items-center rounded-full bg-surface/95 transition-colors hover:bg-primary hover:text-on-primary" aria-label="Previous image" @click="choose(active - 1)">
             <ChevronLeft class="size-5" aria-hidden="true" />
           </button>
-          <button type="button" class="grid size-11 place-items-center rounded-full bg-white/95 transition-colors hover:bg-primary hover:text-white" aria-label="Next image" @click="choose(active + 1)">
+          <button type="button" class="grid size-11 place-items-center rounded-full bg-surface/95 transition-colors hover:bg-primary hover:text-on-primary" aria-label="Next image" @click="choose(active + 1)">
             <ChevronRight class="size-5" aria-hidden="true" />
           </button>
         </div>
@@ -137,7 +137,7 @@ function lbKey(e) {
           role="dialog"
           aria-modal="true"
           aria-label="Enlarged product image"
-          class="fixed inset-0 z-[90] flex flex-col bg-primary/95 text-white"
+          class="fixed inset-0 z-[90] flex flex-col bg-black/92 text-white"
           @keydown="lbKey"
         >
           <div class="flex items-center justify-between px-4 py-3 sm:px-6">

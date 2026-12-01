@@ -24,7 +24,7 @@ useFocusTrap(panel, toRef(props, 'open'), () => emit('close'))
 <template>
   <Teleport to="body">
     <Transition name="scrim">
-      <div v-if="open" class="fixed inset-0 z-[60] bg-primary/50" aria-hidden="true" @click="emit('close')" />
+      <div v-if="open" class="fixed inset-0 z-[60] bg-black/55" aria-hidden="true" @click="emit('close')" />
     </Transition>
     <Transition :name="side === 'right' ? 'slide-right' : 'slide-left'">
       <div

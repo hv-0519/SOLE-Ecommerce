@@ -25,7 +25,7 @@ const emit = defineEmits(['update:modelValue'])
           @change="emit('update:modelValue', s.size)"
         />
         <span
-          class="grid min-h-12 place-items-center border text-sm font-semibold transition-colors duration-150 peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent peer-disabled:cursor-not-allowed peer-disabled:bg-muted peer-disabled:text-line-strong peer-disabled:line-through"
+          class="grid min-h-12 place-items-center border text-sm font-semibold transition-colors duration-150 peer-checked:border-primary peer-checked:bg-primary peer-checked:text-on-primary peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent peer-disabled:cursor-not-allowed peer-disabled:bg-muted peer-disabled:text-line-strong peer-disabled:line-through"
           :class="error ? 'border-danger' : 'border-line hover:border-primary'"
         >{{ s.size }}</span>
         <span class="sr-only">UK {{ s.size }}{{ s.inStock ? '' : ', sold out' }}</span>

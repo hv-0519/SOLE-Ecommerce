@@ -16,7 +16,7 @@ const tiles = EDITORIAL.collections.map((c) => ({ ...c, product: productById[c.i
         :key="t.slug"
         v-reveal="i * 100"
         :to="{ name: 'shop', query: { cat: t.slug } }"
-        class="group relative block overflow-hidden bg-primary"
+        class="group relative block overflow-hidden bg-inverse"
         :class="i === 0 ? 'aspect-[4/5] md:row-span-2 md:aspect-auto' : 'aspect-[4/3] md:aspect-[16/10]'"
       >
         <AppImage
@@ -33,7 +33,7 @@ const tiles = EDITORIAL.collections.map((c) => ({ ...c, product: productById[c.i
             <h3 class="mt-2 text-3xl font-bold lg:text-4xl">{{ t.title }}</h3>
             <p class="mt-1 text-sm text-white/85">{{ t.sub }}</p>
           </div>
-          <span class="grid size-12 shrink-0 place-items-center rounded-full bg-white text-primary transition-colors duration-300 group-hover:bg-accent group-hover:text-white">
+          <span class="grid size-12 shrink-0 place-items-center rounded-full bg-white text-stone-900 transition-colors duration-300 group-hover:bg-accent group-hover:text-on-accent">
             <ArrowUpRight class="size-5 transition-transform duration-300 group-hover:rotate-45" aria-hidden="true" />
           </span>
         </div>

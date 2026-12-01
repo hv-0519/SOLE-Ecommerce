@@ -79,7 +79,7 @@ const fieldClass = (n) => ['field', errors[n] ? '!border-danger' : '']
 <template>
   <div class="container-x pt-10 lg:pt-14">
     <div class="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-8">
-      <h1 class="text-4xl font-extrabold sm:text-5xl lg:text-6xl">Checkout</h1>
+      <h1 class="text-4xl font-bold sm:text-5xl lg:text-6xl">Checkout</h1>
       <span class="demo-tag !text-xs"><Lock class="size-3" aria-hidden="true" /> Demo checkout · no payment taken</span>
     </div>
 
@@ -95,7 +95,7 @@ const fieldClass = (n) => ['field', errors[n] ? '!border-danger' : '']
           tabindex="-1"
           role="alert"
           aria-labelledby="err-title"
-          class="border-l-4 border-danger bg-red-50 p-5"
+          class="border-l-4 border-danger bg-danger-soft p-5"
         >
           <h2 id="err-title" class="flex items-center gap-2 font-sans text-base font-bold tracking-normal text-danger">
             <CircleAlert class="size-5" aria-hidden="true" /> Please fix {{ errorList.length }} {{ errorList.length === 1 ? 'field' : 'fields' }}
@@ -106,7 +106,7 @@ const fieldClass = (n) => ['field', errors[n] ? '!border-danger' : '']
         </div>
 
         <fieldset>
-          <legend class="mb-5 flex items-center gap-3 text-xl font-bold"><span class="grid size-8 place-items-center rounded-full bg-primary font-sans text-sm text-white">1</span> Contact</legend>
+          <legend class="mb-5 flex items-center gap-3 text-xl font-bold"><span class="grid size-8 place-items-center rounded-full bg-primary font-sans text-sm text-on-primary">1</span> Contact</legend>
           <div class="grid gap-5 sm:grid-cols-2">
             <div>
               <label for="f-email" class="label">Email</label>
@@ -123,7 +123,7 @@ const fieldClass = (n) => ['field', errors[n] ? '!border-danger' : '']
         </fieldset>
 
         <fieldset>
-          <legend class="mb-5 flex items-center gap-3 text-xl font-bold"><span class="grid size-8 place-items-center rounded-full bg-primary font-sans text-sm text-white">2</span> Delivery address</legend>
+          <legend class="mb-5 flex items-center gap-3 text-xl font-bold"><span class="grid size-8 place-items-center rounded-full bg-primary font-sans text-sm text-on-primary">2</span> Delivery address</legend>
           <div class="grid gap-5 sm:grid-cols-2">
             <div>
               <label for="f-firstName" class="label">First name</label>
@@ -166,7 +166,7 @@ const fieldClass = (n) => ['field', errors[n] ? '!border-danger' : '']
         </fieldset>
 
         <fieldset>
-          <legend class="mb-5 flex items-center gap-3 text-xl font-bold"><span class="grid size-8 place-items-center rounded-full bg-primary font-sans text-sm text-white">3</span> Delivery method <span class="demo-tag">Demo</span></legend>
+          <legend class="mb-5 flex items-center gap-3 text-xl font-bold"><span class="grid size-8 place-items-center rounded-full bg-primary font-sans text-sm text-on-primary">3</span> Delivery method <span class="demo-tag">Demo</span></legend>
           <div class="grid gap-3 sm:grid-cols-2">
             <label v-for="opt in [
               { v: 'standard', t: 'Standard', d: '3–6 working days', p: cart.shipping ? formatINR(cart.shipping) : 'Free' },
@@ -182,7 +182,7 @@ const fieldClass = (n) => ['field', errors[n] ? '!border-danger' : '']
         </fieldset>
 
         <fieldset>
-          <legend class="mb-5 flex items-center gap-3 text-xl font-bold"><span class="grid size-8 place-items-center rounded-full bg-primary font-sans text-sm text-white">4</span> Payment</legend>
+          <legend class="mb-5 flex items-center gap-3 text-xl font-bold"><span class="grid size-8 place-items-center rounded-full bg-primary font-sans text-sm text-on-primary">4</span> Payment</legend>
           <div class="flex items-start gap-3 border border-dashed border-line-strong bg-muted p-5 text-sm">
             <Lock class="mt-0.5 size-5 shrink-0 text-secondary" aria-hidden="true" />
             <p>
@@ -199,7 +199,7 @@ const fieldClass = (n) => ['field', errors[n] ? '!border-danger' : '']
       </form>
 
       <aside class="lg:col-span-5" aria-label="Order summary">
-        <div class="bg-surface p-6 ring-1 ring-line lg:sticky lg:top-[132px] lg:p-8">
+        <div class="bg-surface p-6 ring-1 ring-line lg:sticky lg:top-[calc(var(--header-h)+1.5rem)] lg:p-8">
           <button type="button" class="flex w-full items-center justify-between lg:pointer-events-none" :aria-expanded="showSummary" @click="showSummary = !showSummary">
             <h2 class="text-2xl font-bold">Order summary</h2>
             <span class="text-sm font-semibold lg:hidden">{{ showSummary ? 'Hide' : 'Show' }} ({{ cart.count }})</span>
@@ -208,7 +208,7 @@ const fieldClass = (n) => ['field', errors[n] ? '!border-danger' : '']
             <li v-for="item in cart.items" :key="item.key" class="flex items-center gap-4">
               <div class="relative shrink-0">
                 <img :src="item.product.images.details[1]" :alt="item.product.name" width="64" height="80" class="h-20 w-16 bg-muted object-cover" />
-                <span class="absolute -right-2 -top-2 grid size-6 place-items-center rounded-full bg-primary text-xs font-bold text-white">{{ item.qty }}</span>
+                <span class="absolute -right-2 -top-2 grid size-6 place-items-center rounded-full bg-primary text-xs font-bold text-on-primary">{{ item.qty }}</span>
               </div>
               <div class="min-w-0 flex-1">
                 <p class="truncate font-semibold">{{ item.product.name }}</p>
@@ -223,7 +223,7 @@ const fieldClass = (n) => ['field', errors[n] ? '!border-danger' : '']
               <span class="text-muted-ink">Express upgrade</span><span class="tabular-nums">+{{ formatINR(expressFee) }}</span>
             </p>
             <p class="mt-3 flex justify-between border-t border-line pt-3 font-semibold">
-              <span>Order total</span><span class="font-display text-xl font-bold tabular-nums">{{ formatINR(total) }}</span>
+              <span>Order total</span><span class="text-xl font-bold tabular-nums">{{ formatINR(total) }}</span>
             </p>
           </div>
         </div>

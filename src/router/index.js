@@ -30,7 +30,8 @@ const router = createRouter({
     return new Promise((resolve) =>
       setTimeout(() => {
         if (saved) resolve(saved)
-        else if (to.hash) resolve({ el: to.hash, top: 120 })
+        // offset by the real sticky-header height (it differs by breakpoint)
+        else if (to.hash) resolve({ el: to.hash, top: (document.querySelector('header')?.offsetHeight || 0) + 16 })
         else resolve({ top: 0 })
       }, delay),
     )

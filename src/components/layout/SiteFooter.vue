@@ -6,7 +6,7 @@ const year = new Date().getFullYear()
 </script>
 
 <template>
-  <footer class="mt-24 bg-primary text-white/80 [&_a]:text-white/80 [&_a:hover]:text-white">
+  <footer class="mt-24 bg-inverse text-white/80 [&_a]:text-white/80 [&_a:hover]:text-white">
     <div class="container-x grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:py-20">
       <div>
         <SiteLogo class="!text-white [&_rect]:fill-white [&_span]:text-white" />

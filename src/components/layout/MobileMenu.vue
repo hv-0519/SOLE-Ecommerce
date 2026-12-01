@@ -18,8 +18,8 @@ watch(() => route.fullPath, () => (ui.menuOpen = false))
 <template>
   <BaseDrawer :open="ui.menuOpen" side="left" title="Menu" width-class="w-[88vw] max-w-sm" @close="ui.menuOpen = false">
     <nav aria-label="Mobile" class="px-5 py-6">
-      <RouterLink to="/shop" class="mb-6 flex items-center justify-between bg-primary px-5 py-4 text-white" data-autofocus>
-        <span class="font-display text-xl font-bold">Shop all 99 styles</span>
+      <RouterLink to="/shop" class="mb-6 flex items-center justify-between bg-primary px-5 py-4 text-on-primary" data-autofocus>
+        <span class="text-xl font-bold">Shop all 99 styles</span>
         <ArrowRight class="size-5" aria-hidden="true" />
       </RouterLink>
       <p class="eyebrow mb-2">Categories</p>
@@ -34,7 +34,7 @@ watch(() => route.fullPath, () => (ui.menuOpen = false))
               loading="lazy"
               class="size-12 object-cover"
             />
-            <span class="flex-1 font-display text-lg font-semibold">{{ c.label }}</span>
+            <span class="flex-1 text-lg font-semibold">{{ c.label }}</span>
             <span class="text-sm text-muted-ink">{{ categoryCount(c.slug) }}</span>
           </RouterLink>
         </li>

@@ -21,7 +21,7 @@ const placed = computed(() =>
         <PackageCheck class="size-9 text-accent" aria-hidden="true" />
       </div>
       <p class="eyebrow mt-8 animate-rise [animation-delay:80ms]">Demo order confirmed</p>
-      <h1 class="mt-3 animate-rise text-4xl font-extrabold sm:text-5xl [animation-delay:140ms]">Thank you, {{ order.name.split(' ')[0] }}.</h1>
+      <h1 class="mt-3 animate-rise text-4xl font-bold sm:text-5xl [animation-delay:140ms]">Thank you, {{ order.name.split(' ')[0] }}.</h1>
       <p class="mx-auto mt-4 max-w-lg animate-rise text-secondary [animation-delay:200ms]">
         This was a simulated order: nothing was charged and nothing will ship. In a live store a confirmation would go to {{ order.email }}.
       </p>
@@ -45,14 +45,14 @@ const placed = computed(() =>
         <dl class="space-y-2 border-t border-line pt-5 text-sm">
           <div class="flex justify-between"><dt class="text-muted-ink">Subtotal</dt><dd class="tabular-nums">{{ formatINR(order.subtotal) }}</dd></div>
           <div class="flex justify-between"><dt class="text-muted-ink">Delivery ({{ order.delivery }})</dt><dd class="tabular-nums">{{ order.shipping ? formatINR(order.shipping) : 'Free' }}</dd></div>
-          <div class="flex justify-between pt-2 text-base font-semibold"><dt>Total</dt><dd class="font-display text-xl font-bold tabular-nums">{{ formatINR(order.total) }}</dd></div>
+          <div class="flex justify-between pt-2 text-base font-semibold"><dt>Total</dt><dd class="text-xl font-bold tabular-nums">{{ formatINR(order.total) }}</dd></div>
         </dl>
       </div>
       <RouterLink to="/shop" class="btn-primary mt-10">Continue shopping</RouterLink>
     </div>
 
     <div v-else class="py-16 text-center">
-      <h1 class="text-4xl font-extrabold">Order not found</h1>
+      <h1 class="text-4xl font-bold">Order not found</h1>
       <p class="mt-3 text-muted-ink">Demo orders are only kept for the most recent checkout on this device.</p>
       <RouterLink to="/shop" class="btn-primary mt-8">Go to the shop</RouterLink>
     </div>

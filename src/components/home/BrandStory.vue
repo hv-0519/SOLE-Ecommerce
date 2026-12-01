@@ -17,13 +17,13 @@ const pillars = [
         <div v-reveal:image class="relative aspect-[4/5] overflow-hidden bg-muted">
           <AppImage :src="p.images.details[1]" :alt="`${p.name} colourways fanned out on turf`" width="900" height="1125" class="h-full w-full object-cover" />
         </div>
-        <p class="absolute -bottom-5 right-5 bg-accent px-5 py-3 font-display text-lg font-bold text-white sm:right-[-1.25rem]">
+        <p class="absolute -bottom-5 right-5 bg-accent px-5 py-3 text-lg font-bold text-on-accent sm:right-[-1.25rem]">
           Est. 2026
         </p>
       </div>
       <div class="lg:col-span-6">
         <p v-reveal class="eyebrow">Our story</p>
-        <h2 id="story-title" v-reveal="80" class="mt-4 text-4xl font-extrabold sm:text-5xl lg:text-6xl">
+        <h2 id="story-title" v-reveal="80" class="mt-4 text-4xl font-bold sm:text-5xl lg:text-6xl">
           A boutique built around <span class="text-accent">choice</span>.
         </h2>
         <p v-reveal="160" class="mt-6 max-w-xl text-lg text-secondary">
@@ -31,7 +31,7 @@ const pillars = [
         </p>
         <ol class="mt-10 divide-y divide-line border-y border-line">
           <li v-for="(x, i) in pillars" :key="x.n" v-reveal="200 + i * 80" class="grid grid-cols-[3rem_1fr] gap-4 py-6">
-            <span class="font-display text-sm font-bold text-accent">{{ x.n }}</span>
+            <span class="text-sm font-bold text-accent">{{ x.n }}</span>
             <div>
               <h3 class="font-sans text-lg font-bold tracking-normal">{{ x.t }}</h3>
               <p class="mt-1 text-muted-ink">{{ x.d }}</p>

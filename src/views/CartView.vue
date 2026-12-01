@@ -13,7 +13,7 @@ const cart = useCartStore()
 
 <template>
   <div class="container-x pt-10 lg:pt-14">
-    <h1 class="border-b border-line pb-8 text-4xl font-extrabold sm:text-5xl lg:text-6xl">
+    <h1 class="border-b border-line pb-8 text-4xl font-bold sm:text-5xl lg:text-6xl">
       Your bag <span class="font-sans text-2xl font-medium text-muted-ink">({{ cart.count }})</span>
     </h1>
 
@@ -41,7 +41,7 @@ const cart = useCartStore()
         </div>
       </section>
       <aside class="lg:col-span-4" aria-label="Order summary">
-        <div class="bg-surface p-6 ring-1 ring-line lg:sticky lg:top-[132px] lg:p-8">
+        <div class="bg-surface p-6 ring-1 ring-line lg:sticky lg:top-[calc(var(--header-h)+1.5rem)] lg:p-8">
           <h2 class="mb-6 text-2xl font-bold">Summary</h2>
           <OrderTotals />
           <RouterLink to="/checkout" class="btn-accent mt-6 w-full">Checkout <ArrowRight class="size-4" aria-hidden="true" /></RouterLink>

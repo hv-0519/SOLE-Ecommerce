@@ -4,6 +4,6 @@
       <rect width="32" height="32" rx="6" fill="currentColor" />
       <path d="M7 21.5c4.5 0 6-1.5 9-4.5s5-4.5 9-4.5v4c-3 0-4.5 1-7 3.5S12.5 25.5 7 25.5z" fill="#C2410C" />
     </svg>
-    <span class="font-display text-2xl font-extrabold tracking-[-0.04em]">SOLE</span>
+    <span class="text-2xl font-bold tracking-[-0.04em]">SOLE</span>
   </RouterLink>
 </template>
